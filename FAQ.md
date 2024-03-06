@@ -6,11 +6,11 @@ _Citra_ is a work-in-progress _Nintendo 3DS_ emulator started in early 2013. _Ci
 
 #### What is _Citra_'s License?
 
-_Citra_ is an open-source project, licensed under the GPLv2 (or any later version). Refer to the [license document](https://github.com/citra-emu/citra/blob/master/license.txt) for more information.
+_Citra_ is an open-source project, licensed under the GPLv2 (or any later version). Refer to the [license document](https://github.com/Zapeth/citra/blob/master/license.txt) for more information.
 
 #### Who made _Citra_?
 
-_Citra_ has an active team of open-source developers. Over 150 people have worked hard on the project since its founding in 2014! The list of contributors can be found on [_GitHub_](https://github.com/citra-emu/citra/graphs/contributors).
+_Citra_ has an active team of open-source developers. Over 150 people have worked hard on the project since its founding in 2014! The list of contributors can be found on [_GitHub_](https://github.com/Zapeth/citra/graphs/contributors).
 
 _Note: Citra is not affiliated with Nintendo in any way._
 
@@ -27,14 +27,14 @@ The name is derived from CTR, which is part of the model number of the original 
 In order to run your games, _Citra_ requires that you dump your games, game updates, DLC and other 3DS system files from a [hacked 3DS](https://3ds.hacks.guide/). This is the only legal way to obtain these files for use in _Citra_. Any other method of obtaining these files is considered piracy and therefore illegal.
 
 For dumping your games:
-* [**Dumping Game Cartridges**](https://citra-emu.org/wiki/dumping-game-cartridges)
-* [**Dumping Installed Titles**](https://citra-emu.org/wiki/dumping-installed-titles)
+* [**Dumping Game Cartridges**](https://github.com/Zapeth/citra/wiki/dumping-game-cartridges)
+* [**Dumping Installed Titles**](https://github.com/Zapeth/citra/wiki/dumping-installed-titles)
 
 For dumping your updates and DLC:
-* [**Dumping Updates and DLC**](https://citra-emu.org/wiki/dumping-updates-and-dlcs/)
+* [**Dumping Updates and DLC**](https://github.com/Zapeth/citra/wiki/dumping-updates-and-dlcs)
 
 Although we provide open-source implementations for the 3DS system files in _Citra_, we recommend users to dump these files from your 3DS for more accuracy:
-* [**Dumping System Archives and Shared Fonts**](https://citra-emu.org/wiki/dumping-system-archives-and-the-shared-fonts-from-a-3ds-console/)
+* [**Dumping System Archives and Shared Fonts**](https://github.com/Zapeth/citra/wiki/dumping-system-archives-and-the-shared-fonts-from-a-3ds-console)
 
 #### Where can I download games to use with _Citra_?
 
@@ -46,7 +46,7 @@ Long answer: Downloading commercial games is illegal and thus strongly frowned u
 
 Yes, though you'll need to dump your 3DS' system keys for this to work:
 
-* [**AES Keys**](https://citra-emu.org/wiki/aes-keys/)
+* [**AES Keys**](https://github.com/Zapeth/citra/wiki/aes-keys)
 
 #### Can _Citra_ run _Pokémon_ games?
 
@@ -76,7 +76,7 @@ Yes, _Citra_ supports networked local Wi-Fi, but does not support connecting to 
 
 That No-Entry sign is our open-source replacement to prevent you from crashing. For Miis to have proper heads and faces, you'll need to dump some system files:
 
-* [**Dumping System Archives and Shared Fonts**](https://citra-emu.org/wiki/dumping-system-archives-and-the-shared-fonts-from-a-3ds-console/)
+* [**Dumping System Archives and Shared Fonts**](https://github.com/Zapeth/citra/wiki/dumping-system-archives-and-the-shared-fonts-from-a-3ds-console)
 
 #### Does _Citra_ have an Android port?
 
@@ -132,7 +132,7 @@ _As mentioned earlier, not all games are created equal. Citra might run certain 
 
 #### I saw a _YouTube_ video about [GAME]/feature, why doesn't it work on the nightly build/Official _Citra_ Android build?
 
-Alternative custom branches may have not been merged into master. We only support nightly builds based on the [master branch](https://github.com/citra-emu/citra).
+Alternative custom branches may have not been merged into master. We only support nightly builds based on the [master branch](https://github.com/Zapeth/citra).
 Unofficial builds are not supported. There may be other branches that are planned to be merged, but must go through vetting first to ensure they are good contributions to the project long term. The same holds true for the official _Citra_ Android builds.
 
 ***
@@ -169,7 +169,7 @@ A log file is a very useful tool for recording relevant information for use in t
 
 #### _Citra's_ log file barely has any information.
 
-You may have an incorrect [_log filter_](https://github.com/citra-emu/citra/wiki/Log-Filters) configured. To reset it, go to *Emulation* in the menu bar, and then *Configure*. Then, in the *Debug* tab, in the *Logging* group, reset the *Global Log Filter* to `*:Info`.
+You may have an incorrect [_log filter_](https://github.com/Zapeth/citra/wiki/Log-Filters) configured. To reset it, go to *Emulation* in the menu bar, and then *Configure*. Then, in the *Debug* tab, in the *Logging* group, reset the *Global Log Filter* to `*:Info`.
 
 #### My game is crashing, but my _Citra_ log file is empty.
 
@@ -260,8 +260,8 @@ Service.ERR <Critical> core/hle/service/err_f.cpp:LogGenericInfo:163:   Desc: 10
 `Service.FS <Info> core/file_sys/archive_selfncch.cpp:OpenRomFS:193: Unable to read RomFS`
 This means that your ROM is corrupted. You'll need to redump your game. Make sure that your Godmode9 is up-to-date and that you have enough free storage space on your SD-Card to perform the dump.
 
-* [**Dumping Game Cartridges**](https://citra-emu.org/wiki/dumping-game-cartridges)
-* [**Dumping Installed Titles**](https://citra-emu.org/wiki/dumping-installed-titles)
+* [**Dumping Game Cartridges**](https://github.com/Zapeth/citra/wiki/dumping-game-cartridges)
+* [**Dumping Installed Titles**](https://github.com/Zapeth/citra/wiki/dumping-installed-titles)
 
 D) Log file output:
 
@@ -422,7 +422,7 @@ You are using an old version of _Citra_.
 
 #### What's the difference between public and unlisted rooms?
 
-When you make a public room, _Citra_ connects to the [Citra Web Service](https://citra-emu.org/wiki/citra-web-service/), authenticates yourself using your token and username, and sends the room details. Then, the _Citra_ Web Service will add your room to the public room listing, so when people go in the Public Game Lobby, they will see the room. Something important to note about a public room is that **the Citra Web Service only hosts room listings, and not the room itself. The room will still be hosted on your computer.**
+When you make a public room, _Citra_ connects to the [Citra Web Service](https://github.com/Zapeth/citra/wiki/citra-web-service), authenticates yourself using your token and username, and sends the room details. Then, the _Citra_ Web Service will add your room to the public room listing, so when people go in the Public Game Lobby, they will see the room. Something important to note about a public room is that **the Citra Web Service only hosts room listings, and not the room itself. The room will still be hosted on your computer.**
 
 When you make an unlisted room, _Citra_ opens a room for any incoming connections, without connecting to the _Citra_ Web Services. For other people to join the room, they will need to enter your IP manually, since they're not going through the Public Game Browser listing.
 
@@ -486,7 +486,7 @@ No. _Citra_ only supports local wireless features between other _Citra_ instance
 
 #### How can I develop or contribute to the project?
 
-If you're interested in contributing, fork the project here in [_GitHub_](https://github.com/citra-emu/citra), and then create a Pull Request when you're ready to submit your contribution. Unless your change is trivial, however, it is strongly recommended that you join our development channel (#citra-dev @ [Libera.Chat](https://libera.chat/)) to coordinate with the developers beforehand. Make sure to review our [coding guidelines](https://github.com/citra-emu/citra/wiki/Contributing) and ensure your changes follow them. If you're looking for ideas on things to work on, try looking around our issue tracker. Some issues are tagged with the [E-easy](https://github.com/citra-emu/citra/issues?q=is:open+is:issue+label:E-easy) label, which means they're smaller tasks that should be easier to get into.
+If you're interested in contributing, fork the project here in [_GitHub_](https://github.com/Zapeth/citra), and then create a Pull Request when you're ready to submit your contribution. Unless your change is trivial, however, it is strongly recommended that you join our development channel (#citra-dev @ [Libera.Chat](https://libera.chat/)) to coordinate with the developers beforehand. Make sure to review our [coding guidelines](https://github.com/Zapeth/citra/wiki/Contributing) and ensure your changes follow them. If you're looking for ideas on things to work on, try looking around our issue tracker. Some issues are tagged with the [E-easy](https://github.com/Zapeth/citra/issues?q=is:open+is:issue+label:E-easy) label, which means they're smaller tasks that should be easier to get into.
 
 #### I'd like to be a beta tester; how can I help?
 

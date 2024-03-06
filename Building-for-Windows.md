@@ -69,7 +69,7 @@ _(Note: Citra by default downloads to `C:\Users\<user-name>\citra` (Master) or `
 
 ![19](https://i.imgur.com/ElN5BdS.png)
 
-* NOTE: Please refer to [Common Issues](https://github.com/citra-emu/citra/wiki/Common-Issues) if any errors. If you did not find a solution feel free to ask us in the IRC channel: #citra @ [Freenode](https://webchat.freenode.net/).
+* NOTE: Please refer to [Common Issues](https://github.com/Zapeth/citra/wiki/Common-Issues) if any errors. If you did not find a solution feel free to ask us in the IRC channel: #citra @ [Freenode](https://webchat.freenode.net/).
 
 ## Clang Build with MSYS2
 

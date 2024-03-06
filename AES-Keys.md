@@ -9,7 +9,7 @@ Note that the ```seeddb.bin``` reflects the seed encryption keys available on yo
 
 The script may also not output a ```seeddb.bin```, or it may display an error when trying to dumping it, which simply indicates that you do not have any seeds and thus should not need them. If this happens you can ignore it.
 
-1. Download the GodMode9 script [here](https://github.com/citra-emu/citra/raw/master/dist/dumpkeys/DumpKeys.gm9) (Right Click -> Save Link As) and save it to the ```gm9/scripts``` directory on your SD card.
+1. Download the GodMode9 script [here](https://github.com/Zapeth/citra/raw/master/dist/dumpkeys/DumpKeys.gm9) (Right Click -> Save Link As) and save it to the ```gm9/scripts``` directory on your SD card.
 2. Launch GodMode9 on your 3DS and run the script by pressing HOME, selecting "Scripts", and selecting "DumpKeys". Wait for the script to finish and return you to the GodMode9 menu, then turn off your 3DS.
 3. On your SD card you will find ```gm9/aes_keys.txt```, and optionally ```gm9/seeddb.bin```. Copy these files to the ```sysdata``` folder in your Citra user directory.
 

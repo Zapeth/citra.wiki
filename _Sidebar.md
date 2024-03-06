@@ -1,4 +1,4 @@
-[Home](https://github.com/citra-emu/citra/wiki)
+[Home](https://github.com/Zapeth/citra/wiki)
 ---
   * **Users:**
     * [FAQ](faq)
