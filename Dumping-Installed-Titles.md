@@ -24,21 +24,21 @@ With the onset of sighax and boot9strap, the supported method of dumping games a
 2. Put the SD card into the 3DS.
 3. Boot into GodMode9 by holding (START) and pressing (POWER).
 
-![GodMode9 root screen](https://i.imgur.com/O9QHXwM.png)
+![GodMode9 root screen](Dumping-Installed-Titles/O9QHXwM.png)
 
 4. Press the (HOME) button and select `Title manager` by pressing (A).
 5. Select either `[A:] SD CARD` or `[1:] NAND/TWL` depending on what you want to dump.
  - **User Installed/eShop Titles**: `[A:] SD CARD`
  - **System Titles**: `[1:] NAND/TWL`
 
-![GodMode9 title list](https://i.imgur.com/EXMEaQy.png)
+![GodMode9 title list](Dumping-Installed-Titles/EXMEaQy.png)
 
 6. Select the title you want to dump.
 8. Select `Manage Title...`.
 9. Select `Dump CXI/NDS file`.
 
-![Title management](https://i.imgur.com/OumZIzi.png)
-![Finished dump](https://i.imgur.com/LN4fWrU.png)
+![Title management](Dumping-Installed-Titles/OumZIzi.png)
+![Finished dump](Dumping-Installed-Titles/LN4fWrU.png)
 
 15. Wait until the dump is completed, and then press (A) to continue.
 16. Hold down (R) and press (START) to power off your 3DS.

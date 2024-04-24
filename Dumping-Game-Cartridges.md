@@ -21,12 +21,12 @@ With the onset of sighax and boot9strap, the supported method of dumping game ca
 2. Put the SD card into the 3DS.
 3. Boot into GodMode9 by holding (START) and pressing (POWER).
 
-![GodMode9 root screen](https://i.imgur.com/O9QHXwM.png)
+![GodMode9 root screen](Dumping-Game-Cartridges/O9QHXwM.png)
 
 3. Select `[C:] GAMECART` by navigating using the D-Pad and pressing (A).
 4. Select `[TitleID]_[version].trim.3ds`, then select `NCSD image options...`, then select `Decrypt file (0:/gm9/out)`.
 
-![Dumping a cartridge](https://i.imgur.com/C0vxMa8.png)
+![Dumping a cartridge](Dumping-Game-Cartridges/C0vxMa8.png)
 
 5. Once this process completes, continue by pressing (A).
 6. Hold (R) and press (START) to power off your 3DS.

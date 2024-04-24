@@ -1,4 +1,4 @@
-![Keymapping](http://i.imgur.com/YD3U1XS.png)
+![Keymapping](Default-Keyboard-Bindings/YD3U1XS.png)
 
 **C Prefix**: C-Stick  
 **D Prefix**: D-Pad

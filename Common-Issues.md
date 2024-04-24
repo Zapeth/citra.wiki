@@ -9,11 +9,11 @@
 ---
 
 * For running Citra builds, make sure to have Qt5Core.dll, Qt5Gui.dll, Qt5OpenGL.dll, Qt5Widgets.dll, Qt5Multimedia.dll, Qt5Network.dll and SDL2.dll in either the application directory or in the system PATH. If not there those files are in C:\Qt\5.4\msvc2013_64_opengl\bin,copy them here. Else, Citra will fail on startup.
-![7](http://i.imgur.com/FQpWsiP.png)
+![7](Common-Issues/FQpWsiP.png)
 
 * Also, make sure platforms/qwindows.dll in the application directory. If not there you will find it in C:\Qt\5.4\msvc2013_64_opengl\plugins\platforms by default. Just copy it.
 
-![8](http://i.imgur.com/RCTaVtE.png)
+![8](Common-Issues/RCTaVtE.png)
 
 * You will also need the x64 variant of [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) from Microsoft (vc_redist.x64.exe), if you don't already have it.
 

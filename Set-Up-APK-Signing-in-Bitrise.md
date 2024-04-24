@@ -1,9 +1,9 @@
 Open `src/android/` in Android studio  
-![](https://imgur.com/kmaFWyG.png)  
-![](https://imgur.com/PE6QtlU.png)  
-![](https://imgur.com/vn6OmDV.png)
+![](Set-Up-APK-Signing-in-Bitrise/kmaFWyG.png)  
+![](Set-Up-APK-Signing-in-Bitrise/PE6QtlU.png)  
+![](Set-Up-APK-Signing-in-Bitrise/vn6OmDV.png)
 Create New
-![](https://imgur.com/sTgCZ8J.png)  
+![](Set-Up-APK-Signing-in-Bitrise/sTgCZ8J.png)  
 Fill out the necessary info, remember the passwords for later  
 Finish the wizard to make sure it works  
 Open the bitrise dash-board and go to workflows>code signing

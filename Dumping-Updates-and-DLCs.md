@@ -19,7 +19,7 @@ With the onset of sighax and boot9strap, the supported method of dumping games a
 2. Put the SD card into the 3DS.
 3. Boot into GodMode9.
 
-![GodMode9 root screen](https://i.imgur.com/O9QHXwM.png)
+![GodMode9 root screen](Dumping-Updates-and-DLCs/O9QHXwM.png)
 
 4. Press the (HOME) button and select `Title manager` by pressing (A).
 5. Select `[A:] SD CARD`
@@ -28,13 +28,13 @@ With the onset of sighax and boot9strap, the supported method of dumping games a
  - **Updates** -  Title ID starts with `0004000e`
  - **DLCs** - Title ID starts with `0004008c`
 
-![GodMode9 Title listing](https://i.imgur.com/Cajx4zr.png)
+![GodMode9 Title listing](Dumping-Updates-and-DLCs/Cajx4zr.png)
 
 7. Select the Update/DLC.
 8. Select `Manage Title...`.
 9. Select `Build CIA (standard)`.
 
-![AC:NL Welcome Amiibo, Build CIA (standard)](https://i.imgur.com/wFOzddr.png)
+![AC:NL Welcome Amiibo, Build CIA (standard)](Dumping-Updates-and-DLCs/wFOzddr.png)
 
 10. Once the dump is complete, press (A) to continue.
 11. Hold down (R) and press (START) to power off your 3DS.
